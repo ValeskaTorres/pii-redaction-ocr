@@ -69,4 +69,4 @@ pip install -r requirements.txt
 
 ## O que aprendi
 
-<!-- Escreva 2 ou 3 frases com as suas palavras. -->
+Aprendi que proteger dados pessoais não pode depender só de atenção humana: com regras claras, dá para automatizar a maior parte do trabalho e medir se funcionou. Criar um gabarito com dados falsos me ensinou a avaliar o resultado com números, contando vazamentos e o que foi preservado. Também ficou claro que a revisão humana continua necessária nos casos que o OCR não lê bem.

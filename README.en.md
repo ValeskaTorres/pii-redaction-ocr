@@ -67,4 +67,4 @@ pip install -r requirements.txt
 
 ## What I learned
 
-<!-- Write 2–3 sentences in your own words. -->
+I learned that protecting personal data cannot rely on human attention alone: with clear rules, most of the work can be automated and measured. Building a ground truth with fake data taught me to evaluate the result with numbers, counting leaks and what was preserved. It also became clear that human review is still needed where OCR struggles.
