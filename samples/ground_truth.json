@@ -1,0 +1,158 @@
+[
+  {
+    "file": "sample_01.png",
+    "personal": [
+      "Fábio Oliveira",
+      "Giovana Silva",
+      "181.590.830-09",
+      "(22) 98104-7851"
+    ],
+    "commercial": [
+      "R$ 2.000,00",
+      "R$ 4.200,00"
+    ]
+  },
+  {
+    "file": "sample_02.png",
+    "personal": [
+      "Ana Souza",
+      "Diego Silva",
+      "996.030.824-30",
+      "(64) 93363-9858"
+    ],
+    "commercial": [
+      "R$ 2.700,00",
+      "R$ 5.100,00"
+    ]
+  },
+  {
+    "file": "sample_03.png",
+    "personal": [
+      "Fábio Souza",
+      "Isabela Souza",
+      "909.378.657-10",
+      "(85) 98424-6924"
+    ],
+    "commercial": [
+      "R$ 5.000,00",
+      "R$ 4.300,00"
+    ]
+  },
+  {
+    "file": "sample_04.png",
+    "personal": [
+      "Bruno Costa",
+      "Isabela Ribeiro",
+      "574.911.862-20",
+      "(54) 93490-9011"
+    ],
+    "commercial": [
+      "R$ 6.500,00",
+      "R$ 1.700,00"
+    ]
+  },
+  {
+    "file": "sample_05.png",
+    "personal": [
+      "Fábio Pereira",
+      "João Ribeiro",
+      "971.147.104-37",
+      "(93) 98301-5662"
+    ],
+    "commercial": [
+      "R$ 6.100,00",
+      "R$ 5.600,00"
+    ]
+  },
+  {
+    "file": "sample_06.png",
+    "personal": [
+      "Carla Souza",
+      "Heitor Silva",
+      "342.366.712-55",
+      "(68) 97580-5552"
+    ],
+    "commercial": [
+      "R$ 2.900,00",
+      "R$ 6.700,00"
+    ]
+  },
+  {
+    "file": "sample_07.png",
+    "personal": [
+      "Fábio Almeida",
+      "Diego Oliveira",
+      "122.330.792-13",
+      "(44) 95619-1067"
+    ],
+    "commercial": [
+      "R$ 3.000,00",
+      "R$ 6.500,00"
+    ]
+  },
+  {
+    "file": "sample_08.png",
+    "personal": [
+      "Carla Silva",
+      "Heitor Almeida",
+      "666.176.031-17",
+      "(37) 98219-3659"
+    ],
+    "commercial": [
+      "R$ 2.600,00",
+      "R$ 5.500,00"
+    ]
+  },
+  {
+    "file": "sample_09.png",
+    "personal": [
+      "João Oliveira",
+      "Isabela Souza",
+      "590.139.624-32",
+      "(55) 96966-8768"
+    ],
+    "commercial": [
+      "R$ 2.700,00",
+      "R$ 2.600,00"
+    ]
+  },
+  {
+    "file": "sample_10.png",
+    "personal": [
+      "Heitor Costa",
+      "Bruno Oliveira",
+      "154.728.038-70",
+      "(57) 93401-9899"
+    ],
+    "commercial": [
+      "R$ 1.500,00",
+      "R$ 7.900,00"
+    ]
+  },
+  {
+    "file": "sample_11.png",
+    "personal": [
+      "Elisa Pereira",
+      "Carla Pereira",
+      "388.853.933-14",
+      "(62) 94714-4275"
+    ],
+    "commercial": [
+      "R$ 7.800,00",
+      "R$ 7.500,00"
+    ]
+  },
+  {
+    "file": "sample_12.png",
+    "personal": [
+      "Ana Costa",
+      "Heitor Costa",
+      "395.755.131-50",
+      "(40) 98701-4222"
+    ],
+    "commercial": [
+      "R$ 5.500,00",
+      "R$ 3.800,00"
+    ]
+  }
+]
